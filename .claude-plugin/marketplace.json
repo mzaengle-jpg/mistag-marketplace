@@ -1,0 +1,12 @@
+{
+  "name": "assort-tools",
+  "owner": {
+    "name": "Assort Health"
+  },
+  "plugins": [
+    {
+      "name": "mistag",
+      "source": "./plugins/mistag"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "mistag",
+  "description": "Audit an org's Resolved-Schedule/Reschedule/Cancel call tags against transcripts; outputs a color-coded xlsx of mistags.",
+  "version": "1.0.0"
+}
